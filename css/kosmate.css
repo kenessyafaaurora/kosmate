@@ -1,0 +1,328 @@
+/* KosMate - penyesuaian tampilan di atas AdminLTE */
+
+:root {
+  --kos-main: #8c2f39;
+  --kos-main-rgb: 140, 47, 57;
+  --kos-dark: #5e1a24;
+  --kos-soft: #f6e8ea;
+  --kos-aksen: #d9a441;
+}
+
+/* penghuni memakai krem dan cokelat kopi supaya beda dengan admin */
+body.tema-penghuni {
+  --kos-main: #7b5a35;
+  --kos-main-rgb: 123, 90, 53;
+  --kos-dark: #4f3a22;
+  --kos-soft: #f5ecd9;
+  --kos-aksen: #8c2f39;
+}
+
+body.tema-admin {
+  background-color: #f6f3f3 !important;
+}
+body.tema-penghuni {
+  background-color: #fcf8ee !important;
+}
+
+/* header dan sidebar */
+.app-header {
+  border-bottom: 3px solid var(--kos-main) !important;
+}
+.tema-admin .app-sidebar {
+  background-color: var(--kos-dark) !important;
+}
+.tema-penghuni .app-sidebar {
+  background-color: #f7efd9 !important;
+  border-right: 1px solid #e9dcbc;
+}
+.tema-penghuni .app-sidebar .sidebar-brand {
+  border-bottom: 1px solid #e9dcbc;
+}
+.tema-admin .brand-link {
+  color: #fff !important;
+}
+.tema-penghuni .brand-link,
+.tema-penghuni .app-sidebar .nav-link {
+  color: #4f3a22 !important;
+}
+.tema-admin .app-sidebar .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+.tema-penghuni .app-sidebar .nav-link:hover {
+  background-color: rgba(123, 90, 53, 0.12);
+}
+.app-sidebar .nav-link.active {
+  background-color: var(--kos-main) !important;
+  color: #fff !important;
+}
+.brand-ikon {
+  font-size: 1.35rem;
+  margin: 0 0.6rem 0 0.3rem;
+  color: var(--kos-aksen);
+}
+.app-footer {
+  font-size: 0.9rem;
+  color: #6b6366;
+}
+
+/* judul halaman */
+.app-content-header h1 {
+  font-weight: 700;
+  color: var(--kos-dark);
+}
+.breadcrumb-item a {
+  color: var(--kos-main);
+  text-decoration: none;
+}
+
+/* kartu dan tabel */
+.card {
+  border: 1px solid #e5dfe0;
+  border-radius: 0.5rem;
+  box-shadow: none;
+}
+.card-header {
+  background-color: #fff;
+  border-bottom: 1px solid #ece6e7;
+}
+.card-title {
+  font-weight: 600;
+  color: var(--kos-dark);
+}
+.table > :not(caption) > * > * {
+  padding: 0.6rem 0.75rem;
+}
+.table th {
+  background-color: var(--kos-soft) !important;
+  color: var(--kos-dark);
+  font-weight: 600;
+}
+
+/* tombol dan isian */
+.btn-primary {
+  --bs-btn-bg: var(--kos-main);
+  --bs-btn-border-color: var(--kos-main);
+  --bs-btn-hover-bg: var(--kos-dark);
+  --bs-btn-hover-border-color: var(--kos-dark);
+  --bs-btn-active-bg: var(--kos-dark);
+  --bs-btn-active-border-color: var(--kos-dark);
+  --bs-btn-disabled-bg: var(--kos-main);
+  --bs-btn-disabled-border-color: var(--kos-main);
+}
+.btn-success {
+  --bs-btn-bg: #44525c;
+  --bs-btn-border-color: #44525c;
+  --bs-btn-hover-bg: #2e3a42;
+  --bs-btn-hover-border-color: #2e3a42;
+  --bs-btn-active-bg: #2e3a42;
+  --bs-btn-active-border-color: #2e3a42;
+}
+.text-bg-primary {
+  background-color: var(--kos-main) !important;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--kos-main);
+  box-shadow: 0 0 0 0.2rem rgba(var(--kos-main-rgb), 0.15);
+}
+
+/* form di dalam kartu */
+.card-body table:not(.table) td {
+  padding: 0.25rem 0.6rem 0.25rem 0;
+  vertical-align: middle;
+}
+.tabel-form {
+  width: 100%;
+  max-width: 620px;
+}
+.tabel-form td:first-child {
+  width: 150px;
+  font-weight: 600;
+  color: #44525c;
+}
+
+/* kotak angka di dashboard */
+.kartu {
+  border-left: 5px solid var(--warna);
+}
+.kartu .angka {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--kos-dark);
+}
+.kartu .teks {
+  margin-top: 0.3rem;
+  font-size: 0.9rem;
+  color: #706a6c;
+}
+.kartu-utama { --warna: var(--kos-main); }
+.kartu-emas { --warna: #d9a441; }
+.kartu-biru { --warna: #3a6f8f; }
+.kartu-jingga { --warna: #cf7a2e; }
+
+/* halaman login dan daftar */
+.halaman-masuk {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background-color: #efe6e7;
+}
+.kotak-masuk {
+  display: flex;
+  width: 100%;
+  max-width: 800px;
+  background-color: #fff;
+  border: 1px solid #dccfd1;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.kotak-masuk .sisi-kiri {
+  flex: 0 0 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2.5rem 2rem;
+  background-color: var(--kos-dark);
+  color: #fff;
+}
+.kotak-masuk .sisi-kiri h1 {
+  margin: 0.5rem 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+.kotak-masuk .sisi-kiri p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+.logo-kos {
+  font-size: 2.6rem;
+  color: var(--kos-aksen);
+}
+.kotak-masuk .sisi-kanan {
+  flex: 1;
+  padding: 2.5rem 2.25rem;
+}
+.kotak-masuk .sisi-kanan h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--kos-dark);
+}
+.pindah {
+  margin: 1.25rem 0 0;
+  font-size: 0.95rem;
+  color: #6b6366;
+}
+.pindah a {
+  color: var(--kos-main);
+  font-weight: 600;
+}
+@media (max-width: 640px) {
+  .kotak-masuk {
+    flex-direction: column;
+  }
+  .kotak-masuk .sisi-kiri {
+    padding: 1.5rem;
+  }
+  .kotak-masuk .sisi-kanan {
+    padding: 1.75rem 1.5rem;
+  }
+}
+
+/* lencana status */
+.lencana {
+  display: inline-block;
+  padding: 0.25em 0.65em;
+  border-radius: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+}
+.lencana-menunggu { background-color: #d9a441; color: #4a3300; }
+.lencana-diproses { background-color: var(--kos-main); }
+.lencana-selesai { background-color: #6c757d; }
+.lencana-lunas { background-color: #3a6f8f; }
+.lencana-ditolak { background-color: #b02a37; }
+.lencana-belum { background-color: #8a8486; }
+
+.ringkas {
+  margin-bottom: 0.9rem;
+  color: #6b6366;
+}
+.item-pengumuman {
+  margin-bottom: 0.8rem;
+  padding: 0.7rem 1rem;
+  background-color: #fff;
+  border: 1px solid #e5dfe0;
+  border-left: 4px solid var(--kos-aksen);
+  border-radius: 0.4rem;
+}
+
+/* gambar pengumuman */
+.gambar-kecil {
+  width: 100px;
+  height: 70px;
+  object-fit: cover;
+  border: 1px solid #e5dfe0;
+  border-radius: 0.3rem;
+}
+.gambar-pengumuman {
+  max-width: 100%;
+  max-height: 240px;
+  border: 1px solid #e5dfe0;
+  border-radius: 0.4rem;
+}
+.gambar-preview {
+  max-width: 300px;
+  max-height: 200px;
+  border: 1px solid #e5dfe0;
+  border-radius: 0.4rem;
+}
+
+/* teks versi di bawah menu */
+.versi-app {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+.tema-penghuni .versi-app {
+  color: #4f3a22;
+}
+
+/* ikon pengganti foto profil penghuni */
+.user-ikon {
+  margin-right: 0.35rem;
+  font-size: 1.7rem;
+  line-height: 1;
+  vertical-align: middle;
+  color: var(--kos-dark);
+}
+.user-ikon-besar {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 4.5rem;
+  line-height: 1;
+  color: #fff;
+}
+
+/* Form tambah pengaduan */
+.form-pengaduan {
+  width: 100%;
+  max-width: 650px;
+  margin-left: 0;
+}
+
+.form-pengaduan .form-control {
+  width: 100%;
+}
+
+.form-pengaduan .form-label {
+  color: var(--kos-dark);
+  margin-bottom: 0.4rem;
+}
+
+.form-pengaduan textarea {
+  resize: vertical;
+}
